@@ -1,0 +1,441 @@
+/*==========================================
+    FADE IN ANIMATION
+==========================================*/
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+        transform:translateY(50px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+/*==========================================
+    SLIDE LEFT
+==========================================*/
+
+@keyframes slideLeft{
+
+    from{
+
+        opacity:0;
+        transform:translateX(-100px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateX(0);
+
+    }
+
+}
+
+/*==========================================
+    SLIDE RIGHT
+==========================================*/
+
+@keyframes slideRight{
+
+    from{
+
+        opacity:0;
+        transform:translateX(100px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateX(0);
+
+    }
+
+}
+
+/*==========================================
+    SCALE IN
+==========================================*/
+
+@keyframes scaleIn{
+
+    from{
+
+        opacity:0;
+        transform:scale(.7);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:scale(1);
+
+    }
+
+}
+
+/*==========================================
+    FLOATING EFFECT
+==========================================*/
+
+@keyframes floating{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-15px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*==========================================
+    GLOW
+==========================================*/
+
+@keyframes glow{
+
+    0%{
+
+        box-shadow:0 0 5px rgba(124,255,79,.2);
+
+    }
+
+    50%{
+
+        box-shadow:0 0 25px rgba(124,255,79,.6);
+
+    }
+
+    100%{
+
+        box-shadow:0 0 5px rgba(124,255,79,.2);
+
+    }
+
+}
+
+/*==========================================
+    ROTATE
+==========================================*/
+
+@keyframes rotate360{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+/*==========================================
+    BUTTON PULSE
+==========================================*/
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.05);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+/*==========================================
+    HERO TITLE
+==========================================*/
+
+.hero h1{
+
+    animation:slideLeft 1s ease;
+
+}
+
+.hero p{
+
+    animation:fadeIn 1.2s ease;
+
+}
+
+.hero-buttons{
+
+    animation:fadeIn 1.5s ease;
+
+}
+
+.socials{
+
+    animation:fadeIn 1.8s ease;
+
+}
+
+/*==========================================
+    HERO IMAGE
+==========================================*/
+
+.hero-right{
+
+    animation:floating 6s ease-in-out infinite;
+
+}
+
+/*==========================================
+    LOGO
+==========================================*/
+
+.logo i{
+
+    animation:rotate360 20s linear infinite;
+
+}
+
+/*==========================================
+    BUTTONS
+==========================================*/
+
+.primary:hover{
+
+    animation:pulse .5s ease;
+
+}
+
+.resume-btn:hover{
+
+    animation:pulse .5s ease;
+
+}
+
+/*==========================================
+    CARDS
+==========================================*/
+
+.card{
+
+    animation:fadeIn .8s ease;
+
+}
+
+.project-card{
+
+    animation:scaleIn .8s ease;
+
+}
+
+.skill-card{
+
+    animation:fadeIn .8s ease;
+
+}
+
+.timeline-item{
+
+    animation:slideRight .8s ease;
+
+}
+
+/*==========================================
+    HOVER GLOW
+==========================================*/
+
+.project-card:hover{
+
+    animation:glow 1.2s infinite;
+
+}
+
+.skill-card:hover{
+
+    animation:glow 1.2s infinite;
+
+}
+
+.card:hover{
+
+    animation:glow 1.2s infinite;
+
+}
+
+/*==========================================
+    SOCIAL ICONS
+==========================================*/
+
+.socials a:hover{
+
+    transform:translateY(-8px) scale(1.08);
+
+}
+
+.footer-social a:hover{
+
+    transform:translateY(-8px);
+
+}
+
+/*==========================================
+    SECTION TITLES
+==========================================*/
+
+.section-title h2{
+
+    animation:fadeIn .8s ease;
+
+}
+
+/*==========================================
+    SCROLL ANIMATION CLASS
+==========================================*/
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(70px);
+
+    transition:all .8s ease;
+
+}
+
+.reveal.active{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/*==========================================
+    IMAGE ZOOM
+==========================================*/
+
+.project-card img{
+
+    transition:transform .6s ease;
+
+}
+
+.project-card:hover img{
+
+    transform:scale(1.12);
+
+}
+
+/*==========================================
+    SMOOTH LINKS
+==========================================*/
+
+.navbar a{
+
+    transition:.3s;
+
+}
+
+.navbar a:hover{
+
+    letter-spacing:1px;
+
+}
+
+/*==========================================
+    CONTACT BUTTON
+==========================================*/
+
+.contact .btn{
+
+    transition:.35s;
+
+}
+
+.contact .btn:hover{
+
+    transform:translateY(-6px);
+
+}
+
+/*==========================================
+    FOOTER LINKS
+==========================================*/
+
+.footer-links a{
+
+    transition:.35s;
+
+}
+
+.footer-links a:hover{
+
+    color:var(--primary);
+
+}
+
+/*==========================================
+    CUSTOM SCROLLBAR
+==========================================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#0d1117;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:50px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#56d13a;
+
+}
